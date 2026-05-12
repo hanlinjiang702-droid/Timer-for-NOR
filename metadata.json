@@ -1,0 +1,6 @@
+{
+  "name": "NOR Test Scorer",
+  "description": "A behavioral scoring tool for the Novel Object Recognition test with keyboard shortcuts and automatic calculation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
